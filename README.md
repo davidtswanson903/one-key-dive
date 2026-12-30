@@ -7,9 +7,18 @@ A demo of a universe worked out from one key, with nothing stored. It runs in th
 [![A living world with a ring, two storms and its seas, seen from orbit](preview.png)](https://davidtswanson903.github.io/one-key-dive/)
 
 One dive leads from the web of galaxies into a galaxy, to a star, its planets and moons, and down to the shore of a
-world. There are no maps, no models and no pictures: every place is worked out on your graphics card, at the moment you
+world. There are no maps, no models and no pictures: every place is worked out on your own machine, at the moment you
 look at it, from the key. Time runs both ways. Galaxies turn, stars age and burst, planets go round, and worlds have
 weather and seas.
+
+Close to the ground, every spot has a past of its own. What happened to the world happens there again, small, one step
+after the other, and leaves ropes of lava, ripples, crystals, pools and stones. On a living world 36 kinds of plants grow
+at every spot, each passed on from parent to child, with small mistakes, from a founder to this place. Two panels show
+both, over the same picture:
+
+| Ground | Plants |
+| --- | --- |
+| [![A moon of ice, and the eight steps that made the ground there](pictures/ground.jpg)](pictures/ground.jpg) | [![A rainforest, and the list of the kinds that grow in it](pictures/plants.jpg)](pictures/plants.jpg) |
 
 ## Moving around
 
@@ -23,6 +32,9 @@ weather and seas.
 | , and . | earlier and later |
 | N | now |
 | L | watch the star's life |
+| P | watch a world's past |
+| G | what happened to the ground you stand on, step by step. Click a stone for its own past |
+| F | the plants around you. Click one to read about it, and walk to the nearest |
 | H | hide the words |
 
 The buttons at the bottom go to a random planet, moon or star, or to a black hole, a pulsar, a supernova, a sea, a storm
@@ -40,8 +52,11 @@ a larger one.
 ## In here
 
 - `index.html` is the whole page, in one file. It also works saved to disk.
-- `update.py` makes it from a new version of the page: it sets the description, puts the font into the file and keeps the
-  key in the address.
+- `parts/` holds what it is made of: the dive, the ground and the plants. Each is a page of its own that does one thing.
+- `join/` holds what brings them together: the ground and the plants stand in the dive's light, air and weather, on its
+  hills, and follow from its key.
+- `update.py` puts it all into `index.html`. Given a new version of one of the three pages, it takes the part from it
+  first, and stops if that page has changed where the parts meet.
 - `font/` holds the font, Outfit, under the SIL Open Font License 1.1 (`font/OFL.txt`).
 
 The code is free to use, under the MIT License (`LICENSE`).
