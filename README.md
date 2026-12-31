@@ -16,6 +16,8 @@ after the other, and leaves ropes of lava, ripples, crystals, pools and stones. 
 at every spot, each passed on from parent to child, with small mistakes, from a founder to this place. Two panels show
 both, over the same picture:
 
+Press **Sound** to hear where you are. Every sound is made in the page from what is there: the wind that bends the trees, the breaker on the screen, thunder that comes later the farther its flash was. Where there is no air, slow turning is told as tones instead.
+
 | Ground | Plants |
 | --- | --- |
 | [![A moon of ice, and the eight steps that made the ground there](pictures/ground.jpg)](pictures/ground.jpg) | [![A rainforest, and the list of the kinds that grow in it](pictures/plants.jpg)](pictures/plants.jpg) |
@@ -35,6 +37,7 @@ both, over the same picture:
 | P | watch a world's past |
 | G | what happened to the ground you stand on, step by step. Click a stone for its own past |
 | F | the plants around you. Click one to read about it, and walk to the nearest |
+| M | sound on and off. The Sound button also shows what you hear, piece by piece, and plays any piece alone |
 | H | hide the words |
 
 The buttons at the bottom go to a random planet, moon or star, or to a black hole, a pulsar, a supernova, a sea, a storm
